@@ -35,6 +35,10 @@
     -webkit-font-smoothing: antialiased; overflow-x: hidden;
   }
   a { color: inherit; text-decoration: none; }
+  /* 줄바꿈: .ch 덩어리 안에서는 안 끊기고, br.pc는 넓은 화면에서만 줄을 나눔 */
+  .ch { white-space: nowrap; }
+  p { text-wrap: pretty; }
+  @media (max-width: 767px) { br.pc { display: none; } }
   img { display: block; max-width: 100%; }
   .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
   ::selection { background: var(--ink); color: #fff; }
@@ -323,7 +327,7 @@
         <span class="line"><span>긍정적인 변화의</span></span>
         <span class="line"><span>시작, 스몰닷<span class="dot"></span></span></span>
       </h1>
-      <p class="lead">작은 시작이 큰 변화를 이끈다는 믿음으로,<br>이커머스에서 건강한 일상을 만듭니다.</p>
+      <p class="lead"><span class="ch">작은 시작이</span> <span class="ch">큰 변화를 이끈다는</span> <span class="ch">믿음으로,</span><br><span class="ch">이커머스에서</span> <span class="ch">건강한 일상을 만듭니다.</span></p>
     </div>
     <div class="scroll-hint">SCROLL<i></i></div>
   </section>
@@ -342,7 +346,10 @@
       </div>
       <div class="sec-body">
         <p class="about-big" data-words>
-          <span class="em">스몰닷(SMALLDOT)</span>은 이커머스 분야에서 <span class="em">긍정의 힘</span>을 기반으로 하는 회사로, 작은 시작이 큰 변화를 이끈다는 믿음을 가지고 설립되었습니다.
+          <span class="ch"><span class="em">스몰닷(SMALLDOT)</span>은</span> <span class="ch">이커머스 분야에서</span><br class="pc">
+          <span class="ch"><span class="em">긍정의 힘</span>을</span> <span class="ch">기반으로 하는 회사로,</span><br class="pc">
+          <span class="ch">작은 시작이</span> <span class="ch">큰 변화를 이끈다는</span><br class="pc">
+          <span class="ch">믿음을 가지고</span> <span class="ch">설립되었습니다.</span>
         </p>
       </div>
     </div>
@@ -355,7 +362,7 @@
         <h2 class="sec-title">이커머스 E-commerce</h2>
       </div>
       <div class="sec-body">
-        <p class="biz-intro reveal">스몰닷은 이커머스 기반의 회사로 건강기능식품 브랜드와 프리미엄 헬스케어기기 브랜드를 운영하고 있습니다.</p>
+        <p class="biz-intro reveal"><span class="ch">스몰닷은</span> <span class="ch">이커머스 기반의 회사로</span> <span class="ch">건강기능식품 브랜드와</span><br class="pc"> <span class="ch">프리미엄 헬스케어기기 브랜드를</span> <span class="ch">운영하고 있습니다.</span></p>
         <div class="brands">
           <div class="brand reveal">
             <span class="idx">01</span>
@@ -388,7 +395,7 @@
         </div>
         <div class="meter" aria-hidden="true"></div>
         <div class="caption">점 하나가 문장을 바꿉니다</div>
-        <p class="vision-text">문장에 작은 점 하나만 찍어도 완전히 다른 문장이 되듯, 작은 점 하나가 주는 긍정의 힘을 믿습니다. 새로운 가능성과 긍정적인 영향력을 만들기 위해 노력하는 스몰닷입니다.</p>
+        <p class="vision-text"><span class="ch">문장에 작은 점 하나만 찍어도</span> <span class="ch">완전히 다른 문장이 되듯,</span><br> <span class="ch">작은 점 하나가 주는</span> <span class="ch">긍정의 힘을 믿습니다.</span><br> <span class="ch">새로운 가능성과</span> <span class="ch">긍정적인 영향력을 만들기 위해</span><br> <span class="ch">노력하는 스몰닷입니다.</span></p>
       </div>
     </div>
     </div>
@@ -404,22 +411,22 @@
         <div class="value reveal">
           <div class="no">01</div>
           <div><h3>작은 시작의 힘</h3><div class="en">Power of Small Beginnings</div></div>
-          <p>작은 시작이라도 변화를 이끄는 힘을 믿습니다. 작은 시작 하나가 주는 변화를 기반으로 끊임없이 성장하고 발전합니다.</p>
+          <p><span class="ch">작은 시작이라도</span> <span class="ch">변화를 이끄는 힘을 믿습니다.</span><br> <span class="ch">작은 시작 하나가 주는</span> <span class="ch">변화를 기반으로</span> <span class="ch">끊임없이 성장하고 발전합니다.</span></p>
         </div>
         <div class="value reveal">
           <div class="no">02</div>
           <div><h3>긍정의 힘</h3><div class="en">Power of Positivity</div></div>
-          <p>긍정적인 사고와 태도를 중요하게 여깁니다. 낙관에 기반한 업무 문화 속에서 함께 협력하며, 어려운 상황에서도 해결책을 찾아 도전합니다.</p>
+          <p><span class="ch">긍정적인 사고와 태도를</span> <span class="ch">중요하게 여깁니다.</span><br> <span class="ch">낙관에 기반한</span> <span class="ch">업무 문화 속에서</span> <span class="ch">함께 협력하며,</span> <span class="ch">어려운 상황에서도</span> <span class="ch">해결책을 찾아 도전합니다.</span></p>
         </div>
         <div class="value reveal">
           <div class="no">03</div>
           <div><h3>혁신과 창의성</h3><div class="en">Innovation &amp; Creativity</div></div>
-          <p>새로운 시각과 아이디어를 수용하고 존중합니다. 빠르게 변하는 이커머스 분야에서 앞서 나가기 위해 지속적인 변화와 새로운 시도를 장려합니다.</p>
+          <p><span class="ch">새로운 시각과 아이디어를</span> <span class="ch">수용하고 존중합니다.</span><br> <span class="ch">빠르게 변하는</span> <span class="ch">이커머스 분야에서</span> <span class="ch">앞서 나가기 위해</span> <span class="ch">지속적인 변화와</span> <span class="ch">새로운 시도를 장려합니다.</span></p>
         </div>
         <div class="value reveal">
           <div class="no">04</div>
           <div><h3>고객 중심</h3><div class="en">Customer-Centric</div></div>
-          <p>언제나 고객의 만족에 초점을 둡니다. 고객과의 긴밀한 소통을 통해 서비스와 제품을 지속적으로 개선해 나갑니다.</p>
+          <p><span class="ch">언제나 고객의 만족에</span> <span class="ch">초점을 둡니다.</span><br> <span class="ch">고객과의 긴밀한</span> <span class="ch">소통을 통해</span> <span class="ch">서비스와 제품을</span> <span class="ch">지속적으로 개선해 나갑니다.</span></p>
         </div>
       </div>
     </div>
@@ -471,15 +478,20 @@
 
   // About 글자를 낱말 단위로 쪼갬
   const about = document.querySelector('[data-words]');
+  // (.ch 덩어리와 br은 그대로 두고 그 안의 글자만 쪼갬)
   const frag = document.createDocumentFragment();
-  about.childNodes.forEach(n => {
-    const isEm = n.nodeType === 1;
-    n.textContent.split(/(\s+)/).forEach(t => {
-      if (!t) return;
-      if (/^\s+$/.test(t)) { frag.append(' '); return; }
-      const s = document.createElement('span'); s.className = 'w' + (isEm ? ' em' : ''); s.textContent = t; frag.append(s);
-    });
+  const split = (node, isEm, out) => node.childNodes.forEach(n => {
+    if (n.nodeType === 3) {
+      n.textContent.split(/(\s+)/).forEach(t => {
+        if (!t) return;
+        if (/^\s+$/.test(t)) { out.append(' '); return; }
+        const s = document.createElement('span'); s.className = 'w' + (isEm ? ' em' : ''); s.textContent = t; out.append(s);
+      });
+    } else if (n.nodeName === 'BR') out.append(n.cloneNode());
+    else if (n.classList.contains('ch')) { const c = n.cloneNode(false); split(n, isEm, c); out.append(c); }
+    else split(n, isEm || n.classList.contains('em'), out);
   });
+  split(about, false, frag);
   about.replaceChildren(frag);
   const words = [...about.querySelectorAll('.w')];
 
